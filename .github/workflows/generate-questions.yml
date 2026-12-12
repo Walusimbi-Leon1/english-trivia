@@ -7,8 +7,6 @@ name: Generate English Trivia Questions
 # generates questions with opencode.ai (big-pickle).
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
