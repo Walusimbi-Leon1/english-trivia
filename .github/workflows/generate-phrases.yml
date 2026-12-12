@@ -13,9 +13,6 @@ on:
         description: "Comma-separated categories to (re)generate (default: all missing/short)"
         required: false
         default: ""
-  schedule:
-    # Daily top-up: fills any category that is short of its target.
-    - cron: "23 3 * * *"
 
 permissions:
   contents: write
